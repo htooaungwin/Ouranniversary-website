@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 5th Anniversary, My Love</title>
+    <!-- Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font and scroll-behavior */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@400;600;700&display=swap');
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8f0fc; /* Soft purple background */
+            color: #4a5568;
+        }
+        .dancing-script {
+            font-family: 'Dancing Script', cursive;
+        }
+        /* Custom gradient for hero section */
+        .bg-hero-gradient {
+            background-image: linear-gradient(to bottom right, #f8c2e8, #b682df);
+        }
+    </style>
+</head>
+<body class="antialiased leading-relaxed">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-lg py-4 fixed w-full z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold text-gray-800 dancing-script">Our Journey</h1>
+            <nav>
+                <ul class="flex space-x-4">
+                    <li><a href="#hero" class="text-gray-600 hover:text-purple-600 transition-colors">Home</a></li>
+                    <li><a href="#gallery" class="text-gray-600 hover:text-purple-600 transition-colors">Memories</a></li>
+                    <li><a href="#message" class="text-gray-600 hover:text-purple-600 transition-colors">Message</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="hero" class="bg-hero-gradient pt-24 pb-16 md:py-32 text-center text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4 dancing-script">
+                Happy 5th Anniversary,
+            </h2>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8">
+                Five years ago, we began this incredible journey together. This website is a small token to celebrate our love, laughter, and all the beautiful memories we've made.
+            </p>
+            <div class="w-48 h-48 md:w-64 md:h-64 mx-auto mb-8 rounded-full shadow-xl overflow-hidden border-4 border-white">
+                <img src="A1.jpg" alt="A photo of the couple" class="w-full h-full object-cover">
+            </div>
+            <p class="text-lg font-semibold">
+                [Htoo Aung Win] & [Myint Myint San]
+            </p>
+            <p class="text-sm">
+                Since [10/Sep/2020]
+            </p>
+        </div>
+    </main>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 dancing-script text-purple-600">Our Favorite Memories</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <!-- Gallery Item 1 -->
+                <div class="bg-gray-50 p-4 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+                    <img src="A12.jpg" alt="Memory 1" class="w-full h-auto rounded-lg mb-4">
+                    <p class="text-gray-600 text-center">Our first trip together, a memory I'll always cherish.</p>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="bg-gray-50 p-4 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+                    <img src="A4.jpg" alt="Memory 2" class="w-full h-auto rounded-lg mb-4">
+                    <p class="text-gray-600 text-center">That one cozy date night that meant the world to me.</p>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="bg-gray-50 p-4 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+                    <img src="A9.jpg" alt="Memory 3" class="w-full h-auto rounded-lg mb-4">
+                    <p class="text-gray-600 text-center">Remember our big adventure? What a wonderful time!</p>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="bg-gray-50 p-4 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+                    <img src="A11.jpg" alt="Memory 4" class="w-full h-auto rounded-lg mb-4">
+                    <p class="text-gray-600 text-center">another special memory here!</p>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="bg-gray-50 p-4 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+                    <img src="A5.jpg" alt="Memory 5" class="w-full h-auto rounded-lg mb-4">
+                    <p class="text-gray-600 text-center">caption for this memory!</p>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="bg-gray-50 p-4 rounded-xl shadow-lg transition-transform transform hover:scale-105">
+                    <img src="A8.jpg" alt="Memory 6" class="w-full h-auto rounded-lg mb-4">
+                    <p class="text-gray-600 text-center">another one! Let's fill this up together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Message Section -->
+    <section id="message" class="bg-hero-gradient py-16 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold dancing-script mb-6">A Special Message Just for You</h3>
+            <p class="text-lg max-w-2xl mx-auto mb-8">
+                Every moment with you is a gift. Thank you for being the most incredible person in my life. Here's to many more years of love and happiness together.
+            </p>
+            <button id="special-button" class="bg-white text-purple-600 font-semibold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">
+                Click for a Surprise
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 [Htoo Aung Win] & [Myint Myint San].</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Get the special button element
+        const specialButton = document.getElementById('special-button');
+
+        // Add a click event listener
+        specialButton.addEventListener('click', () => {
+            // Create a custom message box
+            const messageBox = document.createElement('div');
+            messageBox.className = 'fixed inset-0 flex items-center justify-center p-4 z-50';
+            messageBox.innerHTML = `
+                <div class="bg-black bg-opacity-50 absolute inset-0"></div>
+                <div class="bg-white p-8 rounded-xl shadow-2xl relative z-10 max-w-md w-full text-center">
+                    <h4 class="text-2xl dancing-script text-purple-600 mb-4">Happy Anniversary, My Love!</h4>
+                    <p class="text-gray-800 mb-6">You are my everything, and I'm so grateful for every moment we've shared. I love you more than words can say.</p>
+                    <button onclick="this.parentElement.parentElement.remove()" class="bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-6 rounded-full shadow transition-colors">Close</button>
+                </div>
+            `;
+            document.body.appendChild(messageBox);
+        });
+    </script>
+</body>
+</html>
